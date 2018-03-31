@@ -7,5 +7,5 @@
 6. Set new password
   curl -X POST -d '{"token":"085e972f-a3c0-4c55-9c61-ddbd2ee5b7e3","password":"newpassword"}' http://localhost:8080/api/passwords/reset/token
 7. Test new password by obtaining token
-  curl -X POST -d {"grant_type":"password"} -u admin@h2ms.org:newpassword
+  `curl -X POST -d 'grant_type=password&username=admin@h2ms.org&password=newpassword' -u h2ms:secret http://localhost:8080/oauth/token`
 
